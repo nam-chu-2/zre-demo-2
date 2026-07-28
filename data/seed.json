@@ -1,0 +1,306 @@
+{
+  "properties": [
+    { "id": "prop_maple", "name": "Maple Court Apartments", "address": "1284 Maple Ave, Riverside", "units": 8 },
+    { "id": "prop_birch", "name": "Birch Lane Duplex", "address": "12 Birch Lane, Riverside", "units": 2 },
+    { "id": "prop_harbor", "name": "Harborview Townhomes", "address": "400 Harborview Dr, Bayport", "units": 4 }
+  ],
+  "tenants": [
+    { "id": "t01", "name": "Sarah Okafor", "unit": "1A", "propertyId": "prop_maple", "email": "sarah.okafor@gmail.com", "phone": "(555) 201-3348", "rentAmount": 1450, "leaseEnd": "2027-03-31" },
+    { "id": "t02", "name": "James Whitfield", "unit": "1B", "propertyId": "prop_maple", "email": "jwhitfield88@outlook.com", "phone": "(555) 201-7719", "rentAmount": 1425, "leaseEnd": "2026-11-30" },
+    { "id": "t03", "name": "Priya Raman", "unit": "2A", "propertyId": "prop_maple", "email": "priya.raman@yahoo.com", "phone": "(555) 202-4410", "rentAmount": 1500, "leaseEnd": "2027-01-31" },
+    { "id": "t04", "name": "Marcus Delgado", "unit": "2C", "propertyId": "prop_maple", "email": "m.delgado@gmail.com", "phone": "(555) 202-8873", "rentAmount": 1475, "leaseEnd": "2026-09-30" },
+    { "id": "t05", "name": "Emily Tran", "unit": "3B", "propertyId": "prop_maple", "email": "emily.tran.92@gmail.com", "phone": "(555) 203-1120", "rentAmount": 1550, "leaseEnd": "2027-05-31" },
+    { "id": "t06", "name": "David Kowalski", "unit": "3D", "propertyId": "prop_maple", "email": "dkowalski@protonmail.com", "phone": "(555) 203-6642", "rentAmount": 1450, "leaseEnd": "2026-12-31" },
+    { "id": "t07", "name": "Angela Reyes", "unit": "Unit 1", "propertyId": "prop_birch", "email": "angela.reyes@gmail.com", "phone": "(555) 210-9034", "rentAmount": 1850, "leaseEnd": "2027-02-28" },
+    { "id": "t08", "name": "Tom & Nadia Fischer", "unit": "Unit 2", "propertyId": "prop_birch", "email": "fischerfamily@gmail.com", "phone": "(555) 210-4471", "rentAmount": 1895, "leaseEnd": "2026-08-31" },
+    { "id": "t09", "name": "Linda Cho", "unit": "TH-2", "propertyId": "prop_harbor", "email": "linda.cho@gmail.com", "phone": "(555) 220-3358", "rentAmount": 2150, "leaseEnd": "2027-04-30" },
+    { "id": "t10", "name": "Robert Ellison", "unit": "TH-3", "propertyId": "prop_harbor", "email": "rellison@outlook.com", "phone": "(555) 220-7789", "rentAmount": 2200, "leaseEnd": "2026-10-31" },
+    { "id": "t11", "name": "Fatima Al-Sayed", "unit": "TH-4", "propertyId": "prop_harbor", "email": "fatima.alsayed@gmail.com", "phone": "(555) 221-0192", "rentAmount": 2100, "leaseEnd": "2027-06-30" }
+  ],
+  "messages": [
+    {
+      "id": "msg_01",
+      "tenantId": "t04",
+      "channel": "portal",
+      "subject": "WATER EVERYWHERE - pipe burst under kitchen sink",
+      "body": "Please help ASAP - the pipe under my kitchen sink just burst and water is spraying everywhere. I shut the cabinet valve but it's still leaking a lot and it's starting to spread toward the living room carpet. I put towels down. I'm home all day today. Unit 2C.",
+      "receivedAt": "2026-07-28T08:12:00",
+      "status": "new"
+    },
+    {
+      "id": "msg_02",
+      "tenantId": "t05",
+      "channel": "email",
+      "subject": "Bathroom sink drip",
+      "body": "Hi, not urgent at all, but the bathroom sink faucet in 3B has developed a slow drip over the past week or so. Maybe a drop every few seconds. Whenever someone is out this way it would be great to have it looked at. Thanks! Emily",
+      "receivedAt": "2026-07-27T19:44:00",
+      "status": "new"
+    },
+    {
+      "id": "msg_03",
+      "tenantId": "t02",
+      "channel": "sms",
+      "body": "Hey, quick question - I think my rent autopay might have gone through twice this month? My bank shows two $1425 withdrawals on July 1 and July 2. Can you check on your end? Thanks, James in 1B",
+      "receivedAt": "2026-07-27T16:05:00",
+      "status": "new"
+    },
+    {
+      "id": "msg_04",
+      "tenantId": "t08",
+      "channel": "email",
+      "subject": "Lease renewal - Unit 2 Birch Lane",
+      "body": "Hi, our lease is up at the end of August and we'd love to stay another year if possible. Could you let us know what the renewal terms would look like? Also wondering if a 2-year option is on the table since we're planning to stay in the area. Best, Tom & Nadia",
+      "receivedAt": "2026-07-26T10:30:00",
+      "status": "new"
+    },
+    {
+      "id": "msg_05",
+      "tenantId": "t03",
+      "channel": "portal",
+      "subject": "Noise complaint - upstairs unit",
+      "body": "This is the third weekend in a row that the unit above me (3A?) has had loud music going past 1am. I've knocked on their door twice. Friday it went until almost 2:30am. I work Saturday mornings and this is really wearing me down. Can something be done?",
+      "receivedAt": "2026-07-25T09:20:00",
+      "status": "triaged",
+      "triage": {
+        "urgency": "high",
+        "category": "complaint",
+        "summary": "Priya (2A) reports repeated late-night noise from the unit above, third consecutive weekend, past 1am. She has tried talking to the neighbor twice with no result.",
+        "suggestedReply": "Hi Priya, I'm sorry you've been dealing with this for three weekends running - that's not acceptable. I'll be contacting the tenants in 3A today to remind them of the quiet-hours policy in their lease, and I'll follow up with you by Friday to make sure things have improved. If it happens again this weekend, please document the time and let me know right away."
+      }
+    },
+    {
+      "id": "msg_06",
+      "tenantId": "t09",
+      "channel": "email",
+      "subject": "Guest parking question",
+      "body": "Hi! My parents are visiting for a week starting August 3rd. Is there a guest parking spot they can use at Harborview, or should they park on the street? They'll have one car. Thanks, Linda",
+      "receivedAt": "2026-07-24T14:52:00",
+      "status": "replied",
+      "triage": {
+        "urgency": "low",
+        "category": "general",
+        "summary": "Linda (TH-2) asks about guest parking for her parents' week-long visit starting Aug 3.",
+        "suggestedReply": "Hi Linda, happy to help - Harborview has two unmarked guest spots at the north end of the lot, first come first served. For a week-long stay I'll email you a guest pass to print and leave on the dash so the car isn't flagged. Enjoy the visit!"
+      },
+      "reply": "Hi Linda, happy to help - Harborview has two unmarked guest spots at the north end of the lot, first come first served. For a week-long stay I'll email you a guest pass to print and leave on the dash so the car isn't flagged. Enjoy the visit!"
+    },
+    {
+      "id": "msg_07",
+      "tenantId": "t10",
+      "channel": "portal",
+      "subject": "AC barely cooling",
+      "body": "The AC in TH-3 is running constantly but the house won't get below 79 degrees. Filter looks clean. It's been like this since Sunday and it's supposed to hit 95 this week.",
+      "receivedAt": "2026-07-21T11:15:00",
+      "status": "triaged",
+      "triage": {
+        "urgency": "high",
+        "category": "maintenance",
+        "summary": "Robert (TH-3) reports AC running constantly but not cooling below 79°F since Sunday, during a heat wave. Filter already checked.",
+        "suggestedReply": "Hi Robert, thanks for flagging this and for checking the filter already. With the heat this week I'm treating this as a priority - I've opened a service ticket and will have our HVAC contractor out to TH-3 as soon as they can schedule it, likely within 1-2 days. I'll confirm the appointment window with you shortly."
+      }
+    },
+    {
+      "id": "msg_08",
+      "tenantId": "t01",
+      "channel": "email",
+      "subject": "Re: Pest control visit",
+      "body": "Just confirming the exterminator came by Tuesday as scheduled. Haven't seen any more ants since. Thanks for the quick turnaround!",
+      "receivedAt": "2026-07-23T17:40:00",
+      "status": "replied",
+      "triage": {
+        "urgency": "low",
+        "category": "general",
+        "summary": "Sarah (1A) confirms the pest control visit happened and the ant issue appears resolved.",
+        "suggestedReply": "Great to hear, Sarah - thanks for confirming. If you spot any activity again in the next 30 days, let me know and the exterminator will come back at no charge under their guarantee."
+      },
+      "reply": "Great to hear, Sarah - thanks for confirming. If you spot any activity again in the next 30 days, let me know and the exterminator will come back at no charge under their guarantee."
+    },
+    {
+      "id": "msg_09",
+      "tenantId": "t10",
+      "channel": "email",
+      "subject": "Re: July rent",
+      "body": "Sorry for the delay on July - I switched jobs and my first paycheck lands July 31. I'll send the full rent plus the late fee that same day. Apologies again, this is a one-time thing.",
+      "receivedAt": "2026-07-20T08:55:00",
+      "status": "triaged",
+      "triage": {
+        "urgency": "normal",
+        "category": "payment",
+        "summary": "Robert (TH-3) says July rent will be paid July 31 due to a job change, and acknowledges the late fee.",
+        "suggestedReply": "Hi Robert, thanks for the heads up and for being proactive about it. I've noted July 31 as the expected payment date for the full rent plus the $110 late fee. As long as it arrives by then we're all set - appreciate the communication."
+      }
+    },
+    {
+      "id": "msg_10",
+      "tenantId": "t09",
+      "channel": "sms",
+      "body": "No hot water this morning in TH-2, water heater pilot seems to be out. Tried relighting per the sticker instructions but it won't stay lit.",
+      "receivedAt": "2026-07-08T07:32:00",
+      "status": "replied",
+      "triage": {
+        "urgency": "high",
+        "category": "maintenance",
+        "summary": "Linda (TH-2) has no hot water; water heater pilot light won't stay lit after attempting to relight.",
+        "suggestedReply": "Hi Linda, sorry about the cold shower - a pilot that won't stay lit is usually a thermocouple issue, so I'm sending our plumber out today rather than having you keep trying. I'll text you the arrival window as soon as they confirm."
+      },
+      "reply": "Hi Linda, sorry about the cold shower - a pilot that won't stay lit is usually a thermocouple issue, so I'm sending our plumber out today rather than having you keep trying. I'll text you the arrival window as soon as they confirm."
+    },
+    {
+      "id": "msg_11",
+      "tenantId": "t06",
+      "channel": "portal",
+      "subject": "Garage remote stopped working",
+      "body": "My garage remote for the shared garage stopped working this week. Changed the battery, no luck. Can I get a replacement or get this one reprogrammed?",
+      "receivedAt": "2026-07-18T12:10:00",
+      "status": "triaged",
+      "triage": {
+        "urgency": "low",
+        "category": "general",
+        "summary": "David (3D) needs his garage remote replaced or reprogrammed; battery swap didn't fix it.",
+        "suggestedReply": "Hi David, thanks for trying the battery first. I have spare remotes in the office - I can leave a programmed replacement in your mailbox tomorrow. Please drop the old one in the rent drop box so I can retire it from the system."
+      }
+    },
+    {
+      "id": "msg_12",
+      "tenantId": "t11",
+      "channel": "email",
+      "subject": "Package theft in lobby area",
+      "body": "Hi, my delivery (confirmed dropped off Saturday 2pm) went missing from the Harborview entryway. This is the second time since June. Other neighbors mentioned the same. Could we consider a parcel locker or cameras for the entry?",
+      "receivedAt": "2026-07-22T18:25:00",
+      "status": "triaged",
+      "triage": {
+        "urgency": "normal",
+        "category": "complaint",
+        "summary": "Fatima (TH-4) reports a second stolen package since June and suggests parcel lockers or entry cameras; says neighbors are affected too.",
+        "suggestedReply": "Hi Fatima, I'm sorry that happened again - twice in two months is a pattern, not bad luck. I'm getting quotes this week for a camera covering the entryway and a small parcel locker, and I'll share the plan with all Harborview residents by early August. In the meantime, you're welcome to have packages held at the office."
+      }
+    }
+  ],
+  "tickets": [
+    {
+      "id": "tk_01",
+      "propertyId": "prop_maple",
+      "tenantId": "t03",
+      "title": "Garbage disposal jammed - Unit 2A",
+      "description": "Disposal hums but doesn't spin. Tenant already tried the reset button. Likely foreign object or seized flywheel.",
+      "category": "plumbing",
+      "priority": "medium",
+      "status": "new",
+      "createdAt": "2026-07-26T09:00:00"
+    },
+    {
+      "id": "tk_02",
+      "propertyId": "prop_maple",
+      "tenantId": "t01",
+      "title": "Bathroom exhaust fan rattling - Unit 1A",
+      "description": "Exhaust fan makes a loud rattle at startup. Probably a loose blade or worn motor mount. Not urgent per tenant.",
+      "category": "electrical",
+      "priority": "low",
+      "status": "new",
+      "createdAt": "2026-07-24T15:30:00"
+    },
+    {
+      "id": "tk_03",
+      "propertyId": "prop_harbor",
+      "tenantId": "t10",
+      "title": "AC not cooling - TH-3",
+      "description": "AC runs constantly but won't cool below 79°F. Filter clean. Suspect low refrigerant or failing capacitor. HVAC contractor contacted.",
+      "category": "hvac",
+      "priority": "high",
+      "status": "in_progress",
+      "createdAt": "2026-07-21T11:40:00",
+      "sourceMessageId": "msg_07"
+    },
+    {
+      "id": "tk_04",
+      "propertyId": "prop_maple",
+      "tenantId": "t05",
+      "title": "Water stain on bedroom ceiling - Unit 3B",
+      "description": "Brown stain appeared on ceiling after last storm. Roofer inspecting for flashing leak above unit 3B.",
+      "category": "general",
+      "priority": "high",
+      "status": "in_progress",
+      "createdAt": "2026-07-19T10:00:00"
+    },
+    {
+      "id": "tk_05",
+      "propertyId": "prop_birch",
+      "tenantId": "t07",
+      "title": "Annual furnace inspection - Birch Lane",
+      "description": "Routine annual inspection and filter service for both duplex furnaces. Scheduled with Reliant Heating for Aug 6, 9am-12pm.",
+      "category": "hvac",
+      "priority": "low",
+      "status": "scheduled",
+      "createdAt": "2026-07-15T13:20:00"
+    },
+    {
+      "id": "tk_06",
+      "propertyId": "prop_maple",
+      "tenantId": "t02",
+      "title": "Replace dishwasher - Unit 1B",
+      "description": "Dishwasher (2014) leaking from door seal, second repair this year. Replacing instead. New unit delivery/install scheduled Aug 1.",
+      "category": "appliance",
+      "priority": "medium",
+      "status": "scheduled",
+      "createdAt": "2026-07-12T16:45:00"
+    },
+    {
+      "id": "tk_07",
+      "propertyId": "prop_harbor",
+      "tenantId": "t09",
+      "title": "Water heater pilot won't stay lit - TH-2",
+      "description": "No hot water; pilot won't stay lit. Plumber replaced thermocouple same day. Verified hot water restored.",
+      "category": "plumbing",
+      "priority": "high",
+      "status": "completed",
+      "createdAt": "2026-07-08T08:00:00",
+      "sourceMessageId": "msg_10"
+    },
+    {
+      "id": "tk_08",
+      "propertyId": "prop_maple",
+      "tenantId": "t04",
+      "title": "Broken window latch - Unit 2C",
+      "description": "Living room window latch broken, window wouldn't lock. Replaced latch hardware.",
+      "category": "general",
+      "priority": "low",
+      "status": "completed",
+      "createdAt": "2026-06-28T11:00:00"
+    },
+    {
+      "id": "tk_09",
+      "propertyId": "prop_maple",
+      "tenantId": "t01",
+      "title": "Outlet sparking in kitchen - Unit 1A",
+      "description": "Tenant reported sparking from kitchen counter outlet. Electrician found worn receptacle, replaced outlet and verified wiring same day.",
+      "category": "electrical",
+      "priority": "emergency",
+      "status": "completed",
+      "createdAt": "2026-06-14T09:30:00"
+    }
+  ],
+  "expenses": [
+    { "id": "tx_e01", "propertyId": "prop_maple", "type": "expense", "category": "landscaping", "amount": 320, "date": "2026-02-10", "description": "Monthly grounds service - GreenLine" },
+    { "id": "tx_e02", "propertyId": "prop_maple", "type": "expense", "category": "utilities", "amount": 415, "date": "2026-02-18", "description": "Common area electric & water" },
+    { "id": "tx_e03", "propertyId": "prop_harbor", "type": "expense", "category": "insurance", "amount": 1140, "date": "2026-02-25", "description": "Q1 property insurance - Harborview" },
+    { "id": "tx_e04", "propertyId": "prop_maple", "type": "expense", "category": "repair", "amount": 265, "date": "2026-03-06", "description": "Unit 3D - patch drywall & paint" },
+    { "id": "tx_e05", "propertyId": "prop_maple", "type": "expense", "category": "landscaping", "amount": 320, "date": "2026-03-10", "description": "Monthly grounds service - GreenLine" },
+    { "id": "tx_e06", "propertyId": "prop_birch", "type": "expense", "category": "repair", "amount": 480, "date": "2026-03-21", "description": "Gutter repair after wind storm" },
+    { "id": "tx_e07", "propertyId": "prop_maple", "type": "expense", "category": "utilities", "amount": 398, "date": "2026-03-19", "description": "Common area electric & water" },
+    { "id": "tx_e08", "propertyId": "prop_maple", "type": "expense", "category": "landscaping", "amount": 320, "date": "2026-04-10", "description": "Monthly grounds service - GreenLine" },
+    { "id": "tx_e09", "propertyId": "prop_harbor", "type": "expense", "category": "repair", "amount": 350, "date": "2026-04-16", "description": "TH-4 - re-caulk shower, fix towel bar" },
+    { "id": "tx_e10", "propertyId": "prop_maple", "type": "expense", "category": "utilities", "amount": 405, "date": "2026-04-19", "description": "Common area electric & water" },
+    { "id": "tx_e11", "propertyId": "prop_maple", "type": "expense", "category": "insurance", "amount": 1620, "date": "2026-05-01", "description": "Q2 property insurance - Maple Court" },
+    { "id": "tx_e12", "propertyId": "prop_maple", "type": "expense", "category": "landscaping", "amount": 340, "date": "2026-05-11", "description": "Grounds service + spring mulch" },
+    { "id": "tx_e13", "propertyId": "prop_birch", "type": "expense", "category": "repair", "amount": 220, "date": "2026-05-23", "description": "Unit 1 - replace bathroom fan" },
+    { "id": "tx_e14", "propertyId": "prop_maple", "type": "expense", "category": "utilities", "amount": 422, "date": "2026-05-19", "description": "Common area electric & water" },
+    { "id": "tx_e15", "propertyId": "prop_maple", "type": "expense", "category": "repair", "amount": 190, "date": "2026-06-15", "description": "Unit 1A - replace kitchen outlet (electrician)" },
+    { "id": "tx_e16", "propertyId": "prop_maple", "type": "expense", "category": "landscaping", "amount": 320, "date": "2026-06-10", "description": "Monthly grounds service - GreenLine" },
+    { "id": "tx_e17", "propertyId": "prop_maple", "type": "expense", "category": "utilities", "amount": 431, "date": "2026-06-18", "description": "Common area electric & water" },
+    { "id": "tx_e18", "propertyId": "prop_maple", "type": "expense", "category": "repair", "amount": 310, "date": "2026-06-29", "description": "Unit 2C - window latch + screen replacement" },
+    { "id": "tx_e19", "propertyId": "prop_harbor", "type": "expense", "category": "repair", "amount": 185, "date": "2026-07-08", "description": "TH-2 - water heater thermocouple replacement" },
+    { "id": "tx_e20", "propertyId": "prop_maple", "type": "expense", "category": "landscaping", "amount": 320, "date": "2026-07-10", "description": "Monthly grounds service - GreenLine" },
+    { "id": "tx_e21", "propertyId": "prop_harbor", "type": "expense", "category": "repair", "amount": 890, "date": "2026-07-23", "description": "TH-3 - HVAC capacitor + refrigerant recharge" },
+    { "id": "tx_e22", "propertyId": "prop_maple", "type": "expense", "category": "utilities", "amount": 447, "date": "2026-07-19", "description": "Common area electric & water" }
+  ]
+}
